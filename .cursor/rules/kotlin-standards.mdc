@@ -1,0 +1,9 @@
+---
+description: Kotlin language standards for StayView
+globs: ["**/*.kt", "**/*.kts"]
+alwaysApply: false
+---
+# Kotlin standards
+- No `!!` outside tests.
+- Explicit visibility on top-level declarations used across files.
+- Build with zero warnings.

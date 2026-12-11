@@ -1,0 +1,11 @@
+---
+description: Jetpack Compose structure and testability for StayView
+globs: ["app/src/main/**/*.kt"]
+alwaysApply: false
+---
+# Compose conventions
+- One screen or component per file under com.stayview.<feature>.
+- Composables are stateless where possible; hoist state to the screen.
+- Every tappable element has a Modifier.testTag.
+- Add a @Preview for new components.
+- Tests: app/src/test (JVM) and app/src/androidTest (Compose UI).
